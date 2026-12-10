@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Cloned upstream detector repositories (populated via setup_repos.py)
+repos/
+
+# Personal documents, extracted text, and scan outputs
+extracted/
+scan_results*.json
+*.pdf
+*.docx
+.env
